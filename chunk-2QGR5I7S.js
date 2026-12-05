@@ -1,0 +1,1 @@
+import{T as o,sb as t}from"./chunk-TOPPYTTH.js";var r="https://myerpcloud.runasp.net",I=typeof ERPPRO_API_ORIGIN=="string"&&ERPPRO_API_ORIGIN?ERPPRO_API_ORIGIN:r,n=new o("API_BASE_URL",{providedIn:"root",factory:()=>t()?`${I}/api/v1`:`${I}/api/v1`}),R=new o("HUB_URL",{providedIn:"root",factory:()=>t()?"/hubs/erp":`${I}/hubs/erp`});export{n as a,R as b};
